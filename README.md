@@ -317,7 +317,7 @@ Ces tests ne vérifient qu'une partie de ce qui est demandé (ils ne vérifient 
 - Exécuter l'ensemble des fonctionnalités de la partie C à l'exécution de ```main.py```.
 - L'interaction utilisateur doit respecter les messages demandés; tout écart peut entraîner une pénalité.
 - Le non-respect des consignes, une mauvaise interaction entre l'utilisateur et la machine (messages affichés non compréhensibles)
-entraine une sanction systématique de la note tout en faisant abstraction de la logique du programme.
+entraine la perte de points tout en faisant abstraction de la logique du programme.
 
 ## Résumé de la notation
 
